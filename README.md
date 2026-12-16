@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey, I'm Sharkove 👋
 
-<!--
-**Sharkove/Sharkove** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Project Management · Creative Direction · AI-Assisted Development**
 
-Here are some ideas to get you started:
+I'm focused on building digital products, shaping creative concepts and exploring AI-assisted workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+### Royalis World
+
+An independent 2D MMORPG project.
+
+My responsibilities:
+- Project management
+- Creative and visual direction
+- AI-assisted website development
+- Marketing and community development
+
+### Wire
+
+A multi-platform content publishing and automation project.
+
+## Currently Learning
+
+- UI/UX Design
+- Product Management
+- Digital Marketing
+- Art Direction
+- AI Workflows
+- English
+
+## Philosophy
+
+> Build with purpose. Learn continuously. Improve every day.
+
+## Connect
+
+- [Royalis World](https://github.com/RoyalisWorld)
+- [Twitter / X](https://x.com/RoyalisWorld)
