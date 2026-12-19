@@ -1,39 +1,15 @@
-# Hey, I'm Sharkove 👋
+# Sharkove
 
-**Project Management · Creative Direction · AI-Assisted Development**
+**Product & Project Management · Creative Direction**
 
-I'm focused on building digital products, shaping creative concepts and exploring AI-assisted workflows.
+Building digital products with AI.
 
-## Current Projects
+### Projects
 
-### Royalis World
+- **Royalis World** — Independent 2D MMORPG.
+- **Wire** — Content publishing & automation.
 
-An independent 2D MMORPG project.
+---
 
-My responsibilities:
-- Project management
-- Creative and visual direction
-- AI-assisted website development
-- Marketing and community development
+*Building with purpose.*
 
-### Wire
-
-A multi-platform content publishing and automation project.
-
-## Currently Learning
-
-- UI/UX Design
-- Product Management
-- Digital Marketing
-- Art Direction
-- AI Workflows
-- English
-
-## Philosophy
-
-> Build with purpose. Learn continuously. Improve every day.
-
-## Connect
-
-- [Royalis World](https://github.com/RoyalisWorld)
-- [Twitter / X](https://x.com/RoyalisWorld)
